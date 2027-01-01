@@ -104,6 +104,10 @@ Le front est hébergé sur Vercel
 
 Possibilité de revenir à une version précédente avec Vercel
 
+## Projet en pause
+
+Le projet est terminé et mis en pause : le site reste en ligne, mais il ne fonctionne pas tant que l'API est arrêtée. La procédure pour le relancer est décrite dans le [README de l'API](https://github.com/Nolan910/FitTogether-CDA#projet-en-pause).
+
 ## Veille
 
 `npm audit` dans la CI et Dependabot signalent les failles et les mises à jour des dépendances.
